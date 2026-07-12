@@ -1,0 +1,152 @@
+{
+  "artificial intelligence": {
+    "CBOW-Unigram": [
+      "feature",
+      "smartphone",
+      "advanced",
+      "unveiled",
+      "dominant",
+      "playoff",
+      "performance",
+      "squad",
+      "basketball",
+      "tech"
+    ],
+    "CBOW-Bigram": [],
+    "CBOW-Trigram": [],
+    "SkipGram-Unigram": [
+      "feature",
+      "smartphone",
+      "unveiled",
+      "advanced",
+      "tech",
+      "conference",
+      "control",
+      "privacy",
+      "application",
+      "showcased"
+    ],
+    "SkipGram-Bigram": [],
+    "SkipGram-Trigram": []
+  },
+  "company": {
+    "CBOW-Unigram": [
+      "statement",
+      "financial",
+      "shareholder",
+      "meeting",
+      "reported",
+      "strong",
+      "quarterly",
+      "earnings",
+      "driven",
+      "sale"
+    ],
+    "CBOW-Bigram": [],
+    "CBOW-Trigram": [],
+    "SkipGram-Unigram": [
+      "unveiled",
+      "reported",
+      "strong",
+      "financial",
+      "smartphone",
+      "statement",
+      "quarterly",
+      "shareholder",
+      "meeting",
+      "earnings"
+    ],
+    "SkipGram-Bigram": [],
+    "SkipGram-Trigram": []
+  },
+  "government": {
+    "CBOW-Unigram": [
+      "initiative",
+      "benefited",
+      "small",
+      "combat",
+      "corruption",
+      "funding",
+      "office",
+      "launched",
+      "partnership",
+      "entrepreneur"
+    ],
+    "CBOW-Bigram": [],
+    "CBOW-Trigram": [],
+    "SkipGram-Unigram": [
+      "initiative",
+      "benefited",
+      "combat",
+      "small",
+      "corruption",
+      "office",
+      "launched",
+      "brand",
+      "crowdfunding",
+      "channel"
+    ],
+    "SkipGram-Bigram": [],
+    "SkipGram-Trigram": []
+  },
+  "health": {
+    "CBOW-Unigram": [
+      "affordable",
+      "support",
+      "mental",
+      "provide",
+      "service",
+      "quality",
+      "study",
+      "expanded",
+      "cardiovascular",
+      "examined"
+    ],
+    "CBOW-Bigram": [],
+    "CBOW-Trigram": [],
+    "SkipGram-Unigram": [
+      "mental",
+      "iiwearable",
+      "monitor",
+      "metric",
+      "examined",
+      "cardiovascular",
+      "effect",
+      "official",
+      "quality",
+      "wellness"
+    ],
+    "SkipGram-Bigram": [],
+    "SkipGram-Trigram": []
+  },
+  "team": {
+    "CBOW-Unigram": [
+      "swimming",
+      "broke",
+      "thrilling",
+      "secured",
+      "multiple",
+      "victory",
+      "final",
+      "research",
+      "regional",
+      "investigated"
+    ],
+    "CBOW-Bigram": [],
+    "CBOW-Trigram": [],
+    "SkipGram-Unigram": [
+      "broke",
+      "swimming",
+      "development",
+      "secured",
+      "thrilling",
+      "investigated",
+      "multiple",
+      "victory",
+      "benefit",
+      "research"
+    ],
+    "SkipGram-Bigram": [],
+    "SkipGram-Trigram": []
+  }
+}

@@ -1,0 +1,7 @@
+Model,Ngram,Accuracy,Precision,Recall,F1
+NaiveBayes,Unigram,1.0,1.0,1.0,1.0
+LogisticRegression,Unigram,1.0,1.0,1.0,1.0
+NaiveBayes,Bigram,1.0,1.0,1.0,1.0
+LogisticRegression,Bigram,1.0,1.0,1.0,1.0
+NaiveBayes,Trigram,1.0,1.0,1.0,1.0
+LogisticRegression,Trigram,1.0,1.0,1.0,1.0
